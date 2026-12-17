@@ -1,3 +1,5 @@
+![Rahul Singh Rajput – Rahul09.com](rahul09_banner.png)
+
 # Hi 👋, I'm Rahul Singh Rajput
 
 ### Senior Digital Marketing Manager · SEO & Performance Marketing · Java Developer
