@@ -37,16 +37,16 @@ I also bring a technical edge: I use **Java, Python and C++** to build reporting
 
 ## 💼 Experience
 
-**Senior Digital Marketing Manager** · MetaBlock Technologies · *Aug 2026 – Present*
+**Senior Digital Marketing Manager** · MetaBlock Technologies · *Aug 2026 – Present*\
 Lead digital growth strategy across SEO, paid search and social; plan and optimise Google Ads and Meta Ads for lead generation; drive technical SEO and content strategy.
 
-**Digital Marketing Manager & SEO / Paid Media Consultant** · Self-employed · *Jan 2021 – Present*
+**Digital Marketing Manager & SEO / Paid Media Consultant** · Self-employed · *Jan 2021 – Present*\
 Google Ads for US-market accounts, SEO and content strategy for client websites, and custom Java tools for automated reporting.
 
-**Java Developer** · Freelance · *2025 – Present*
+**Java Developer** · Freelance · *2025 – Present*\
 Java applications and backend tools, including database management, API integrations and website performance optimisation.
 
-**Marketing Expert** · Freelancer.com · *2024 – 2025*
+**Marketing Expert** · Freelancer.com · *2024 – 2025*\
 Scaled Google Ads and Facebook Ads with budgets above ₹2 lakh per month, grew Instagram and YouTube communities, and designed Mailchimp email funnels.
 
 ---
